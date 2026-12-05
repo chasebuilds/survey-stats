@@ -300,6 +300,7 @@ directories.
 - [cohort-lab](https://github.com/chasebuilds/cohort-lab): cohort retention analysis
 - [sheet2sql](https://github.com/chasebuilds/sheet2sql): spreadsheet to SQL loader
 - [ab-stats](https://github.com/chasebuilds/ab-stats): A/B test analyzer with SRM gate, CUPED and sequential looks
+- [nps-text](https://github.com/chasebuilds/nps-text): NPS and survey comment analyzer
 
 ## License
 
