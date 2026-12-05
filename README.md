@@ -295,6 +295,11 @@ py -3.14 -m ruff check .
 CI runs ruff and pytest on Ubuntu and Windows with Python 3.11 and 3.14. Tests write only to pytest's temporary
 directories.
 
+## Related projects
+
+- [cohort-lab](https://github.com/chasebuilds/cohort-lab): cohort retention analysis
+- [sheet2sql](https://github.com/chasebuilds/sheet2sql): spreadsheet to SQL loader
+
 ## License
 
 MIT, see [LICENSE](LICENSE).
